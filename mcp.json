@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "spend-router": {
+      "url": "https://router.tensorust.com/api/mcp"
+    }
+  }
+}
